@@ -76,7 +76,15 @@ The game records the mic with FMOD (Voxler `MicrophoneFmod`). On each `VocalsCon
 Rough budget at defaults: mic capture through PipeWire (~21 ms at quantum 1024) + `LatencyMs` (default 20; 15 works on a 60+ fps PC, 10 crackles) + FMOD mixer (480 x 4, ~40 ms, set by the game) + PipeWire output (~21 ms). The effects add none.
 
 - Tune `LatencyMs` with F9/F10 per PC if needed; no system changes required.
-- Ask PipeWire for smaller buffers for the game only, in the Steam launch options: `PULSE_LATENCY_MSEC=10 ./run_bepinex.sh %command%`
+- Ask PipeWire for smaller buffers for the game only, in the Steam launch options: `PULSE_LATENCY_MSEC=10 ./run_bepinex.sh %command%` (native build only; under Proton it made things worse).
+- Under Proton (r2modman), Wine asks PipeWire for 1024-sample blocks (~21 ms) on both the mic and the output. Lowering PipeWire's block size while the game runs helps and didn't crackle on the test PC: `pw-metadata -n settings 0 clock.force-quantum 256` (undo with `0`). To do it automatically, save this as a script and use `/path/to/script %command%` as launch options:
+
+```bash
+#!/usr/bin/env bash
+trap 'pw-metadata -n settings 0 clock.force-quantum 0 >/dev/null 2>&1' EXIT
+pw-metadata -n settings 0 clock.force-quantum 256 >/dev/null 2>&1
+"$@"
+```
 
 ## Notes
 
