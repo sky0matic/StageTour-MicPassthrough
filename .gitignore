@@ -1,0 +1,7 @@
+src/bin/
+src/obj/
+.decomp/
+.tools/
+vendor/
+dist/
+docs/settings-lib-prompt.md
