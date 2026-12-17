@@ -26,7 +26,7 @@ This mod was built with AI assistance (Claude, through Claude Code): a human dev
 
 ## Install (players)
 
-From [Thunderstore](https://thunderstore.io/c/stage-tour/) with r2modman or the Thunderstore app, or manually: put `StageTour.MicPassthrough.dll` in `BepInEx/plugins/MicPassthrough/`. Needs BepInEx 6 IL2CPP (bleeding edge). Developed and tested on the native Linux build; Windows support is untested.
+From [Thunderstore](https://thunderstore.io/c/stage-tour/) with r2modman or the Thunderstore app, or manually: put `StageTour.MicPassthrough.dll` in `BepInEx/plugins/MicPassthrough/`. Needs BepInEx 6 IL2CPP (bleeding edge). Tested on the native Linux build and on the Windows build through Proton (with r2modman).
 
 ## Setup (native Linux build, for development)
 
@@ -81,7 +81,7 @@ Rough budget at defaults: mic capture through PipeWire (~21 ms at quantum 1024) 
 ## Notes
 
 - BepInEx itself has to live in the game folder; the pinned installer zip stays out of git.
-- Windows: the FMOD library is loaded as `fmodstudio.dll`. Untested; reports welcome.
+- Windows: the FMOD library is loaded as `fmodstudio.dll` (tested through Proton).
 - `UnityLogListening = false` in `BepInEx.cfg` is required, or the game crashes at boot (BepInEx/BepInEx#474).
 - Play offline with mods. Mic Passthrough only adds sound and doesn't touch scoring, but mods in online modes may break the game's terms.
 
