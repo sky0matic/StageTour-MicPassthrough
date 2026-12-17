@@ -28,7 +28,7 @@ Every key can be changed.
 
 `BepInEx/config/community.stagetour.micpassthrough.cfg`, applied live mid-song.
 
-With [Mod Settings](https://thunderstore.io/c/stage-tour/) installed (optional), all of them are in the main menu's **Mods** screen, with hotkeys set by pressing the key, and the main ones in the pause menu. Mic Passthrough doesn't need it.
+With [Mod Settings](https://thunderstore.io/c/stage-tour/p/sky0matic/ModSettings/) installed (optional), all of them are in the main menu's **Mods** screen, with hotkeys set by pressing the key, and the main ones in the pause menu. Mic Passthrough doesn't need it.
 
 - If you hear crackling, raise Latency. If your voice feels late, lower it.
 - If room noise gets through between phrases, raise the noise gate threshold; if quiet singing gets cut, lower it. The log (`BepInEx/LogOutput.log`) shows your mic's quiet and loud levels after each song.
