@@ -13,7 +13,7 @@ public sealed class Plugin : BasePlugin
 {
     public const string Guid = "community.stagetour.micpassthrough";
     public const string Name = "Mic Passthrough";
-    public const string Version = "0.1.0";
+    public const string Version = "0.1.1";
 
     private const long StaleAfterMs = 250;
 

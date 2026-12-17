@@ -1,6 +1,6 @@
 {
   "name": "MicPassthrough",
-  "version_number": "0.1.0",
+  "version_number": "0.1.1",
   "website_url": "https://github.com/sky0matic/StageTour-MicPassthrough",
   "description": "Hear yourself while you sing: plays your mic back through the game with Rock Band-style effects (echo, reverb, noise gate, Star Power swell). Live hotkeys.",
   "dependencies": [

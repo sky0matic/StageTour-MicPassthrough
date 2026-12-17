@@ -4,7 +4,7 @@ A BepInEx mod for **STAGE TOUR** (RedOctane, 2026) that plays your microphone ba
 
 Hear yourself through the game while you sing, like mic passthrough in Rock Band.
 
-Status: v0.1.0 works in game (normal songs and Karaoke), including the Star Power swell, on-screen hotkey messages and master-volume following. The noise gate still needs its default threshold tuned.
+Status: v0.1.1 works in game (normal songs and Karaoke), including the Star Power swell, on-screen hotkey messages and master-volume following. The noise gate still needs its default threshold tuned.
 
 ## Built with AI
 
